@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><title>CApp · Retorno Open Finance</title></head>
+<body>
+  <h3>Autorización recibida</h3>
+  <p>Copia el parámetro <b>code</b> de la barra de direcciones.</p>
+  <pre id="q"></pre>
+  <script>document.getElementById('q').textContent = location.search;</script>
+</body>
+</html>
